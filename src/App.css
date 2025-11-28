@@ -2,17 +2,6 @@
   text-align: center;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
 .App-header {
   background-color: #282c34;
   min-height: 100vh;
@@ -28,11 +17,50 @@
   color: #61dafb;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.rateStar {
+  display: flex;
+  gap: 5px;
+  justify-content: center;
+}
+.myCard {
+  max-width: 250px;
+}
+.myCard p {
+  font-size:13px;
+}
+.myCard img {
+  border: 1px solid white;    
+  max-height: 310px;
+}
+.myCard:hover {
+  box-shadow: goldenrod 0px 3px 8px;
+  cursor: pointer;
+}
+
+.movieList {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    width: 100%;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+.mForm {
+    border-bottom: 1px solid rgba(200, 200, 200, 0.2);
+    padding: 15px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    min-width: 500px;
+}
+.mForm .labelTitle {
+  font-size: 1.3rem;
+}
+
+.filterContainer {
+    display: flex;
+    gap: 10px;
+    padding: 10px 20px 20px 20px;
+    margin-bottom: 30px;
+    border-bottom: 1px solid rgba(200, 200, 200, 0.2);
 }
